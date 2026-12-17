@@ -25,12 +25,13 @@ SECRET_KEY = 'django-insecure-82c1^+i+=-&fxgc8iqo)4&mya7*@kigw-*(mfejga3g#@v%m3_
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
 
 INSTALLED_APPS = [
+    'polls.apps.PollsConfig',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
